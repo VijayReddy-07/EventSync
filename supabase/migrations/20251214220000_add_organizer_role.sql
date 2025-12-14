@@ -1,0 +1,1 @@
+-- Migration removed: organizer role is no longer used.
